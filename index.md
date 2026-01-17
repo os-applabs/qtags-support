@@ -1,4 +1,4 @@
-# tags — Support
+# Support
 
 If you need help, contact:
 - Email: os.maintainer@gmail.com
